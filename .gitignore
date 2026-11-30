@@ -1,0 +1,16 @@
+code/
+**/.env
+**/*token*.json
+**/*credentials*.json
+**/*.db
+**/*.index
+**/dump.rdb
+sim/.venv/
+sim/runtime/
+sim/out/
+
+**/__pycache__/
+**/.pytest_cache/
+
+.archive/
+.DS_Store
